@@ -9,6 +9,7 @@ import {
   ScrollView,
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
+import { StatusBar } from "expo-status-bar";
 import { images } from "../constants/index";
 import Loading from "../components/Loading";
 import { Sun, Snowflake } from 'lucide-react-native';
@@ -81,6 +82,7 @@ export default function HomeScreen() {
 
   return (
     <SafeAreaView className="bg-black h-full">
+      <StatusBar style="light" backgroundColor="black" />
       <ScrollView
         keyboardShouldPersistTaps="handled"
         contentContainerStyle={{ flexGrow: 1, height: '100%', paddingHorizontal: 24, paddingTop: 40, paddingBottom: 40 }}
